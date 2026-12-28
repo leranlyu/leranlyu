@@ -15,8 +15,8 @@ M.Sc. Computational Science & Engineering, ETH Zurich · Research Assistant, Ins
 
 ## Other projects
 
-- **[huayuan](https://github.com/leranlyu/huayuan)** — WeChat mini program for a TCM clinic.
-- **[GAMEBOY_DEMO_GROUP2](https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2)** — Game Boy emulator team project, 2023.
+- **[huayuan](https://github.com/leranlyu/huayuan)** — WeChat mini program for a bottled-water delivery business.
+- **[GAMEBOY_DEMO_GROUP2](https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2)** — Game Boy assembly demo games — GTIIT software engineering team project, 2023.
 
 ## Interests
 
