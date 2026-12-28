@@ -6,7 +6,7 @@ M.Sc. Computational Science & Engineering, ETH Zurich · Research Assistant, Ins
 
 ## Featured
 
-- **[Junction Lab — 5D PINN Surrogate](https://leranlyu.github.io/ebm-pinn-lab/)** — interactive demo: a physics-informed surrogate for an n⁺–n⁻–n⁺ silicon device (energy-balance model), benchmarked against ATLAS. Worst field error 0.46%, ~390× faster per case. Code: [ebm-pinn-lab](https://github.com/leranlyu/ebm-pinn-lab)
+- **[EBM PINN Lab — 5D PINN Surrogate](https://leranlyu.github.io/ebm-pinn-lab/)** — interactive demo: a physics-informed surrogate for an n⁺–n⁻–n⁺ silicon device (energy-balance model), benchmarked against ATLAS. Worst field error 0.46%, ~390× faster per case. Code: [ebm-pinn-lab](https://github.com/leranlyu/ebm-pinn-lab)
 
 ## Projects
 
