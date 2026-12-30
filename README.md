@@ -13,7 +13,7 @@ I’m open to industry roles in **scientific ML, TCAD/EDA and semiconductor simu
 
 我在苏黎世联邦理工学院电磁场研究所担任研究助理，开发半导体器件有限元求解器和物理信息神经网络。我研究如何快速预测器件内部的物理场，以及能从电场分布中反推出哪些器件参数。
 
-目前正在寻找科学机器学习、TCAD/EDA 和半导体仿真方向的工业界岗位。欢迎查看[个人主页](https://leranlyu.github.io/)或[在线体验器件仿真](https://leranlyu.github.io/ebm-pinn-lab/)。
+目前正在寻找科学机器学习、TCAD/EDA 和半导体仿真方向的工业界岗位。欢迎查看[个人主页](https://leranlyu.github.io/)、[PINN4EBM 研究成果](https://github.com/leranlyu/pinn4ebm_present)或[在线体验器件仿真](https://leranlyu.github.io/ebm-pinn-lab/)。
 
 </details>
 
@@ -25,7 +25,7 @@ How does changing the bias or doping affect an n⁺–n⁻–n⁺ silicon device
 | :---: | :---: | :---: |
 | **≈390×** | **0.48%** | **12** |
 
-[Run the simulation](https://leranlyu.github.io/ebm-pinn-lab/) · [Explore the code](https://github.com/leranlyu/ebm-pinn-lab)
+[Run the simulation](https://leranlyu.github.io/ebm-pinn-lab/) · [Research results](https://github.com/leranlyu/pinn4ebm_present)
 
 <details>
 <summary>See the field profiles and benchmark details</summary>
@@ -39,7 +39,11 @@ How does changing the bias or doping affect an n⁺–n⁻–n⁺ silicon device
 
 ## Selected projects
 
-**[PINN4HDM / PINN4EBM](https://github.com/leranlyu/pinn4hdm_present) · PyTorch**  
+**[PINN4EBM · Inverse device design](https://github.com/leranlyu/pinn4ebm_present) · PyTorch and Silvaco ATLAS**
+
+I designed a doping profile to match a target electric field in a 200 nm silicon device. The field error was 0.124% in the design model and 0.894% when I tested the same profile independently in ATLAS.
+
+**[PINN4HDM · Semiconductor transport](https://github.com/leranlyu/pinn4hdm_present) · PyTorch**  
 I built physics-informed neural networks for 1D and 2D hydrodynamic and energy-balance transport. In inverse experiments, the best reconstruction of a 0.5 V bias reached 0.038% relative error.
 
 **[2D GaAs drift–diffusion solver](https://github.com/leranlyu/ddm_2d_for_gaas_present) · MATLAB**  
