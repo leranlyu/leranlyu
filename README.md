@@ -1,30 +1,52 @@
-# Leran Lyu
+# Leran Lyu · 吕乐然
 
-Physics-informed machine learning for semiconductor device simulation — PINNs, differentiable solvers and surrogate models for TCAD.
+**Computational Scientist · Scientific Machine Learning & Semiconductor Simulation**
 
-M.Sc. Computational Science & Engineering, ETH Zurich · Research Assistant, Institute of Electromagnetic Fields, ETH Zurich · Dual B.Sc. (Materials Science & Engineering; Mathematics & Computer Science), Guangdong Technion.
+I build semiconductor simulation tools, from finite-element solvers to neural surrogates that run in a browser. As a research assistant at ETH Zurich’s [Institute of Electromagnetic Fields](https://ife.ee.ethz.ch/), I study how accurately we can predict fields inside a device and which device parameters we can recover from those fields.
 
-## Featured
+I’m open to industry roles in **scientific ML, TCAD/EDA and semiconductor simulation**.
 
-- **[EBM PINN Lab — 5D PINN Surrogate](https://leranlyu.github.io/ebm-pinn-lab/)** — interactive demo: a physics-informed surrogate for an n⁺–n⁻–n⁺ silicon device (energy-balance model), benchmarked against ATLAS. Worst field error 0.46%, ~390× faster per case. Code: [ebm-pinn-lab](https://github.com/leranlyu/ebm-pinn-lab)
+[Website](https://leranlyu.github.io/) · [Live demo](https://leranlyu.github.io/ebm-pinn-lab/) · [CV](https://leranlyu.github.io/Leran_Lyu_CV_EN.pdf) · [中文简历](https://leranlyu.github.io/Leran_Lyu_CV_ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/llr015) · [Email](mailto:llr015@outlook.com)
 
-## Projects
+<details>
+<summary>中文简介</summary>
 
-- **[pinn4hdm_present](https://github.com/leranlyu/pinn4hdm_present)** — Physics-informed neural networks for semiconductor hydrodynamic and energy-balance models, benchmarked against ATLAS.
-- **[ddm_2d_for_gaas_present](https://github.com/leranlyu/ddm_2d_for_gaas_present)** — 2D GaAs drift-diffusion FEM solver for semiconductor device simulation (MATLAB).
+我在苏黎世联邦理工学院电磁场研究所担任研究助理，开发半导体器件有限元求解器和物理信息神经网络。我研究如何快速预测器件内部的物理场，以及能从电场分布中反推出哪些器件参数。
 
-## Other projects
+目前正在寻找科学机器学习、TCAD/EDA 和半导体仿真方向的工业界岗位。欢迎查看[个人主页](https://leranlyu.github.io/)或[在线体验器件仿真](https://leranlyu.github.io/ebm-pinn-lab/)。
 
-- **[huayuan](https://github.com/leranlyu/huayuan)** — WeChat mini program for a bottled-water delivery business.
-- **[GAMEBOY_DEMO_GROUP2](https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2)** — Game Boy assembly demo games — GTIIT software engineering team project, 2023.
+</details>
 
-## Interests
+## [EBM PINN Lab](https://leranlyu.github.io/ebm-pinn-lab/)
 
-- Physics-informed neural networks & neural operators for PDEs
-- Differentiable simulation, surrogate modelling for TCAD / EDA
-- Inverse problems: parameter & doping-profile identification
+How does changing the bias or doping affect an n⁺–n⁻–n⁺ silicon device? Try the five-dimensional surrogate to predict eight physical fields, or run the inverse model to estimate device parameters from an electric-field profile.
 
-## Links
+| Speedup vs. ATLAS | Mean relative L² error | Held-out ATLAS cases |
+| :---: | :---: | :---: |
+| **≈390×** | **0.48%** | **12** |
 
-- Personal site: https://leranlyu.github.io
-- LinkedIn: https://www.linkedin.com/in/llr015
+[Run the simulation](https://leranlyu.github.io/ebm-pinn-lab/) · [Explore the code](https://github.com/leranlyu/ebm-pinn-lab)
+
+<details>
+<summary>See the field profiles and benchmark details</summary>
+
+![Six field profiles predicted by the 5D surrogate compared with ATLAS at W = 220 nm](https://leranlyu.github.io/surrogate.png)
+
+- **Accuracy.** I trained the surrogate with 10 reference profiles and averaged relative L² errors equally across eight fields and 12 held-out cases. The physics-only model averaged 0.70%.
+- **Timing.** ATLAS took 145 s per case. Surrogate inference took 0.37 s for 1,000 points using Node.js 24 on a shared cloud CPU. The comparison excludes training time.
+
+</details>
+
+## Selected projects
+
+**[PINN4HDM / PINN4EBM](https://github.com/leranlyu/pinn4hdm_present) · PyTorch**  
+I built physics-informed neural networks for 1D and 2D hydrodynamic and energy-balance transport. In inverse experiments, the best reconstruction of a 0.5 V bias reached 0.038% relative error.
+
+**[2D GaAs drift–diffusion solver](https://github.com/leranlyu/ddm_2d_for_gaas_present) · MATLAB**  
+I assembled the finite-element equations for Poisson and carrier continuity, implemented backward Euler time stepping and relaxed Gummel iteration, and checked the resulting fields and currents against COMSOL.
+
+## Background
+
+I’ve completed all credits for the M.Sc. in Computational Science and Engineering at ETH Zurich. I hold dual B.Sc. degrees in Materials Science and Engineering and Mathematics with Computer Science from Guangdong Technion.
+
+Outside semiconductor research, I’ve worked on [Huayuan](https://github.com/leranlyu/huayuan), a WeChat mini program for water delivery, and a [Game Boy assembly project](https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2).
